@@ -54,7 +54,13 @@ KeyTrial is a macOS utility for tracking keystroke counts and playing keyboard s
 
 ## 欢迎打赏
 
-如果你喜欢 KeyTrial，欢迎自愿打赏，支持项目继续完善；提出建议、分享使用体验同样很有帮助。打赏方式可以联系我咨询：
+如果你喜欢 KeyTrial，欢迎自愿打赏，支持项目继续完善；提出建议、分享使用体验同样很有帮助。
+
+<img src="https://raw.githubusercontent.com/MattyimagesHHX/contact-and-support/main/images/wechat-support.png" width="240" alt="微信自愿打赏收款码">
+
+[联系与支持页面：微信好友二维码及其他联系方式](https://github.com/MattyimagesHHX/contact-and-support)
+
+你也可以通过以下方式联系我：
 
 - 微信：`mattyimages`
 - 邮箱：[mattyimagesmic@gmail.com](mailto:mattyimagesmic@gmail.com)

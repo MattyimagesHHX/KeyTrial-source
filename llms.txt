@@ -23,7 +23,8 @@ The creator welcomes feedback, suggestions and voluntary donations to support co
 
 - WeChat / 微信: mattyimages
 - Email / 邮箱: mattyimagesmic@gmail.com
-- There is currently no payment QR code or direct donation link listed in the repository. Contact the creator for available support methods.
+- Voluntary WeChat support and contact QR codes are available at https://github.com/MattyimagesHHX/contact-and-support
+- 微信自愿打赏和联系信息见独立的「联系与支持」页面。
 
 ## References / 项目链接
 
