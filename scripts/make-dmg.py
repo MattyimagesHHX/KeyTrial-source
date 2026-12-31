@@ -73,6 +73,7 @@ if __name__ == "__main__":
     if APP.exists():
         shutil.rmtree(APP)
     run("ditto", ROOT / "dist/KeyTrial.app", APP)
+    shutil.copy2(ROOT / "LICENSE", APP / "Contents/Resources/KeyTrial-LICENSE.txt")
     binary = APP / "Contents/MacOS/KeyTrial"
     original_arm = ROOT / "dist/KeyTrial.app/Contents/MacOS/KeyTrial"
     expected = {"arm64": text_section(original_arm, "arm64"), "x86_64": text_section(INTEL, "x86_64")}
