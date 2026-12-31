@@ -38,4 +38,9 @@
 
 ## 支持项目
 
-如果你觉得 KeyTrial 有帮助，欢迎分享使用体验、提出建议，或协助改进。赞助方式将在准备好后补充。
+如果你觉得 KeyTrial 有帮助，欢迎分享使用体验、提出建议，或协助改进。
+
+- 微信：`mattyimages`
+- 邮箱：[mattyimagesmic@gmail.com](mailto:mattyimagesmic@gmail.com)
+
+如希望支持项目或咨询商业授权，也可以通过以上方式联系。
