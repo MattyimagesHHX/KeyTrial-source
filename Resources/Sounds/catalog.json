@@ -1,0 +1,37 @@
+{
+  "revision": "dca17c1ced7764e3d8d940057c3f52984aaf1dc3",
+  "packs": [
+    {
+      "id": "black",
+      "name": "黑轴",
+      "detail": "沉稳扎实",
+      "source": "https://github.com/hainguyents13/mechvibes/tree/dca17c1ced7764e3d8d940057c3f52984aaf1dc3/soundpacks/keyboard/cherrymx-black-abs",
+      "originalSHA256": "8c23cf05846e7126c3d3b7cde161395dcbabc084493458716bffbdf491ed14ab",
+      "wavSHA256": "ea514ff2906ea7aef6ad3924faffbcfa91d0e15130b3f092ba8dce4f82bc99df"
+    },
+    {
+      "id": "brown",
+      "name": "茶轴",
+      "detail": "轻巧段落",
+      "source": "https://github.com/hainguyents13/mechvibes/tree/dca17c1ced7764e3d8d940057c3f52984aaf1dc3/soundpacks/keyboard/cherrymx-brown-abs",
+      "originalSHA256": "1a77001c5741aff8102c967ba7b8f42d40771506f185174ff40d0de78a265385",
+      "wavSHA256": "8238a8889c43f2cef7e3b2a448f58e9e3413c1606b6e4164b26284de8a0e3f03"
+    },
+    {
+      "id": "blue",
+      "name": "青轴",
+      "detail": "清脆有声",
+      "source": "https://github.com/hainguyents13/mechvibes/tree/dca17c1ced7764e3d8d940057c3f52984aaf1dc3/soundpacks/keyboard/cherrymx-blue-abs",
+      "originalSHA256": "8cf6f7dc90f869b5544c4ec8d1fdb8d975c057d9383020920b03cf46323b1ca1",
+      "wavSHA256": "ea552948891a88cdc35ca312af4e1eb3e3029ac33f034d0cdf018848b7d78d15"
+    },
+    {
+      "id": "red",
+      "name": "红轴",
+      "detail": "柔和顺滑",
+      "source": "https://github.com/hainguyents13/mechvibes/tree/dca17c1ced7764e3d8d940057c3f52984aaf1dc3/soundpacks/keyboard/cherrymx-red-abs",
+      "originalSHA256": "330f91fc14f5a5232594f17058f02603ea67226fafd362fcf94e90463dbdcb40",
+      "wavSHA256": "83f2d8372f068dbba2a66b606d525e3cfd264891dbc9e16563e03f3b7e5be1d1"
+    }
+  ]
+}
