@@ -4,6 +4,8 @@
 
 KeyTrial is a macOS utility for tracking keystroke counts and playing keyboard sounds. Its source is available for noncommercial use; see [LICENSE](LICENSE).
 
+**[下载 macOS 安装包 · Download for macOS](https://github.com/MattyimagesHHX/KeyTrial-source/releases/tag/v1.5.0)**
+
 [AI-readable project overview / AI 阅读说明](llms.txt)
 
 **想先看功能？** [键盘统计](#键盘统计) · [按键音](#按键音) · [使用与权限](#使用与权限)  
@@ -27,7 +29,7 @@ KeyTrial is a macOS utility for tracking keystroke counts and playing keyboard s
 
 需要 **macOS 14 或以上**。在其他 App 中计数和播放声音，需要在系统设置中授予 KeyTrial「输入监控」权限。密码框等系统安全输入期间，系统可能暂时阻止监听。
 
-当前源码基于 **1.5.0（build 8）**。此前提供的安装包使用临时签名，尚未完成 Apple 公证；Intel 版本曾交叉编译，仍需 Intel 真机验证。目前仓库尚未发布可直接下载安装的 Release；可以按照下面的步骤从源码构建。
+当前源码基于 **1.5.0（build 8）**。此前提供的安装包使用临时签名，尚未完成 Apple 公证；Intel 版本曾交叉编译，仍需 Intel 真机验证。[下载 KeyTrial 1.5.0 安装包](https://github.com/MattyimagesHHX/KeyTrial-source/releases/tag/v1.5.0)：打开 DMG，将 KeyTrial 拖入 Applications（应用程序）后启动。
 
 ## 构建与测试
 
